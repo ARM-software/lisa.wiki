@@ -1,3 +1,5 @@
+# This wiki is deprecated, see the main [documentation](https://lisa-linux-integrated-system-analysis.readthedocs.io/)
+
 ## Contents
 
 1. [Linux Targets](https://github.com/ARM-software/lisa/wiki/Target-platform-requirements#linux-targets)
