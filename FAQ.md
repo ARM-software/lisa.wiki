@@ -1,3 +1,5 @@
+# This wiki is deprecated, see the main [documentation](https://lisa-linux-integrated-system-analysis.readthedocs.io/)
+
 ## How do I get a new device up and running in LISA ?
 
 As it stands, there is a bit of work to get a new target device working with LISA. There are plans to make this process more user-friendly, see https://github.com/ARM-software/lisa/issues/425
