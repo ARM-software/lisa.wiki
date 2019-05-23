@@ -1,3 +1,5 @@
+# This wiki is deprecated, see the main [documentation](https://lisa-linux-integrated-system-analysis.readthedocs.io/)
+
 Once you've cloned LISA, source init_env to initialize the LISA Shell, which provides
 a convenient set of shell commands for easy access to many LISA related
 functions.
