@@ -1,3 +1,5 @@
+# This wiki is deprecated, see the main [documentation](https://lisa-linux-integrated-system-analysis.readthedocs.io/)
+
 ## Systrace
 
 When performing tests on Android devices, it is possible to exploit [`systrace`](https://developer.android.com/studio/profile/systrace-commandline.html).
