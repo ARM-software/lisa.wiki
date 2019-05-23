@@ -1,3 +1,5 @@
+# This wiki is deprecated, see the main [documentation](https://lisa-linux-integrated-system-analysis.readthedocs.io/)
+
 ## LISA - Linux Interactive System Analysis
 
 ### What is LISA?
